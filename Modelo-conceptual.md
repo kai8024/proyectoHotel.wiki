@@ -1,4 +1,4 @@
-## Modelo entidad-relacion
+## Modelo conceptual
 
 ![CONCEPTULHOTEL-Página-1 drawio](https://github.com/user-attachments/assets/e8c963e7-7f2a-4569-91f0-ace6cb27271c)
 
