@@ -1,1 +1,6 @@
-![](https://ibb.co/x3K9yrV)
+## Modelo entidad-relacion
+![](https://res.cloudinary.com/di7qg8fb5/image/upload/v1724916551/CONCEPTULHOTEL-P%C3%A1gina-1.drawio_d5ojde.png)
+
+***
+## Modelo relacional
+![](https://res.cloudinary.com/di7qg8fb5/image/upload/v1724916632/CONCEPTULHOTEL-P%C3%A1gina-2.drawio_rt0jy5.png)
