@@ -15,7 +15,6 @@
 
 * Los usuarios deben poder realizar reservas seleccionando las habitaciones disponibles según su búsqueda.
 * La aplicación debe permitir a los usuarios gestionar sus reservas existentes, incluyendo la posibilidad de cancelar o modificar reservas.
-* Los usuarios deben recibir confirmaciones de reserva y notificaciones de cualquier cambio en sus reservas a través de la aplicación y por correo electrónico.
 ### Información de Atracciones Cercanas:
 
 * La aplicación debe proporcionar a los usuarios una lista de sitios y atracciones cercanas al hotel que pueden visitar durante su estancia.
@@ -23,5 +22,4 @@
 ### Sistema de Sugerencias y Reclamos:
 
 * La aplicación debe contar con una funcionalidad para que los usuarios puedan enviar sugerencias o presentar reclamos directamente desde la plataforma.
-* Los usuarios deben poder describir su experiencia y, opcionalmente, adjuntar fotos o documentos para respaldar sus comentarios.
-* La aplicación debe confirmar la recepción de la sugerencia o reclamo, y proporcionar un número de seguimiento para consultas posteriores.
+* Los usuarios deben poder describir su experiencia.
