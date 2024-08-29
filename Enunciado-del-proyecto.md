@@ -1,5 +1,4 @@
 
-***
 # App de Reserva de un Hotel
 ***
 
