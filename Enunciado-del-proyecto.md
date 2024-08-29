@@ -1,5 +1,5 @@
 
-# App de Reserva de un Hotel
+# App de reserva y gestión de un Hotel
 ***
 
 ### Descripción:
