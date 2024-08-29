@@ -1,7 +1,9 @@
 ## Modelo entidad-relacion
 
-https://res.cloudinary.com/ddspax2xk/image/upload/v1724946267/CONCEPTULHOTEL-P%C3%A1gina-1.drawio_zmf25j.png
+![CONCEPTULHOTEL-Página-1 drawio](https://github.com/user-attachments/assets/e8c963e7-7f2a-4569-91f0-ace6cb27271c)
+
 
 ***
 ## Modelo relacional
-![](https://res.cloudinary.com/di7qg8fb5/image/upload/v1724916632/CONCEPTULHOTEL-P%C3%A1gina-2.drawio_rt0jy5.png)
+![CONCEPTULHOTEL-Página-2 drawio](https://github.com/user-attachments/assets/a61e4555-0d7f-4bf4-bd4c-167ae0594c57)
+
