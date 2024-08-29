@@ -6,3 +6,8 @@
 ***
 ### Analisis
 * Requerimientos
+* Casos de uso
+
+***
+### Diseño UML de la solución
+* Diseño UML de la solucion
