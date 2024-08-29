@@ -5,7 +5,7 @@
 
 ***
 ### Analisis
-* Requerimientos
+* [Requerimientos](https://github.com/kai8024/proyectoHotel/wiki/Requerimientos)
 * Casos de uso
 
 ***
