@@ -4,7 +4,3 @@
 
 
 
-***
-## Modelo relacional
-![CONCEPTULHOTEL-Página-2 drawio](https://github.com/user-attachments/assets/a61e4555-0d7f-4bf4-bd4c-167ae0594c57)
-
