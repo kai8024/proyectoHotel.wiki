@@ -1,6 +1,7 @@
-## Modelo conceptual
 
-![CONCEPTULHOTEL-Página-1 drawio](https://github.com/user-attachments/assets/e8c963e7-7f2a-4569-91f0-ace6cb27271c)
+## Modelo conceptual
+![class-diagram](https://github.com/user-attachments/assets/e01262aa-2431-4b97-96a1-c5c1c8ef3f50)
+
 
 
 ***
