@@ -1,5 +1,8 @@
 # Casos de uso
 
+| Codigo | Nombre Corto | Prioridad |
+| CU1 | Registrar Usuario | Alta |
+
 ***
 
 ### Requerimiento 1
