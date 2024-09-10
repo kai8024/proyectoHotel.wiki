@@ -1,7 +1,10 @@
 # Casos de uso
 
 | Codigo | Nombre Corto | Prioridad |
-| CU1 | Registrar Usuario | Alta |
+| ----- | ----------- | ----------- |
+| CU01 | Registrar Usuario | Media|
+| CU02 | Iniciar Sesion | Media |
+| CU03 | Registrar Usuario | Alta |
 
 ***
 
