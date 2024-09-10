@@ -7,8 +7,8 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
+| Autor | @Kai8024 - 09/09/2024 |
+| Nombre | Registrar Usuario |
 | Descripción | < < Detalle > > |
 | Datos salida| < < Listado o N/A > >  |
 | Actor | < < rol que ejecuta > >|
