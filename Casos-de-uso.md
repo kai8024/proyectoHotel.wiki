@@ -1,3 +1,7 @@
+# Casos de uso
+
+***
+
 ### Almacenar un destino de viaje
 ## Identificación
 
