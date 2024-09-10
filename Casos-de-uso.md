@@ -21,16 +21,15 @@
 | Actor | Sistema |
 | ----- | ------- |
 | 1. El usuario accede a la página de registro. | |
-| | 1. El sistema muestra el formulario de registro. |
-| 2. El usuario completa el formulario con su nombre, correo electrónico y contraseña. | |
-| | 2. El sistema valida la información ingresada. |
-| 3. El usuario envía el formulario de registro. | |
-| | 3. El sistema verifica que la dirección de correo electrónico no esté ya registrada. |
-| | 4. El sistema almacena la información del usuario en la base de datos. |
-| | 5. El sistema envía un correo de confirmación al usuario con un enlace para verificar su dirección de correo electrónico. |
-| 4. El usuario recibe el correo de confirmación y hace clic en el enlace para verificar su cuenta. | |
-| | 6. El sistema valida el enlace de confirmación y activa la cuenta del usuario. |
-| | 7. El sistema muestra una página de confirmación y redirige al usuario a la página de inicio de sesión. |
+| | 2. El sistema muestra el formulario de registro. |
+| 3. El usuario completa el formulario con su nombre, correo electrónico y contraseña. | |
+| | 4. El sistema valida la información ingresada. |
+| 5. El usuario envía el formulario de registro. | |
+| | 6. El sistema verifica que la dirección de correo electrónico no esté ya registrada. |
+| | 7. El sistema almacena la información del usuario en la base de datos. |
+| 8. El usuario recibe el correo de confirmación y hace clic en el enlace para verificar su cuenta. | |
+| | 9. El sistema valida el enlace de confirmación y activa la cuenta del usuario. |
+| | 10. El sistema muestra una página de confirmación y redirige al usuario a la página de inicio de sesión. |
 
 ## Excepciones
 
@@ -61,15 +60,15 @@
 | Actor | Sistema |
 | ----- | ------- |
 | 1. El usuario accede a la página de inicio de sesión. | |
-| | 1. El sistema muestra el formulario de inicio de sesión. |
-| 2. El usuario ingresa su nombre de usuario y contraseña. | |
-| | 2. El sistema valida las credenciales ingresadas. |
-| 3. El usuario envía el formulario de inicio de sesión. | |
-| | 3. El sistema verifica que las credenciales sean correctas. |
-| | 4. El sistema autentica al usuario y establece una sesión. |
-| | 5. El sistema redirige al usuario a la interfaz principal del sistema. |
-| 4. El usuario accede a la interfaz principal del sistema. | |
-| | 6. El sistema muestra la interfaz principal con las opciones disponibles para el usuario. |
+| | 2. El sistema muestra el formulario de inicio de sesión. |
+| 3. El usuario ingresa su nombre de usuario y contraseña. | |
+| | 4. El sistema valida las credenciales ingresadas. |
+| 5. El usuario envía el formulario de inicio de sesión. | |
+| | 6. El sistema verifica que las credenciales sean correctas. |
+| | 7. El sistema autentica al usuario y establece una sesión. |
+| | 8. El sistema redirige al usuario a la interfaz principal del sistema. |
+| 9. El usuario accede a la interfaz principal del sistema. | |
+| | 10. El sistema muestra la interfaz principal con las opciones disponibles para el usuario. |
 
 ## Excepciones
 
