@@ -2,7 +2,7 @@
 
 | Codigo | Nombre Corto | Prioridad |
 | ----- | ----------- | ----------- |
-| CU01 | Registrar Usuario | Media|
+| [CU01](https://github.com/kai8024/proyectoHotel/wiki/CU01) | Registrar Usuario | Media|
 | CU02 | Iniciar Sesión | Media |
 | CU03 | Cerrar Sesión | Media |
 
