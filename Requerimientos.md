@@ -9,8 +9,7 @@
 | RQ-04 | La aplicación debe permitir a los usuarios buscar disponibilidad de habitaciones en el hotel para un rango de fechas específico, visualizando los datos ordenados por precio con los campos uno, dos, tres y cuatro. Si hay más de 50 resultados, se debe utilizar un paginador. Si se desea, se debe incluir un botón para descargar la lista de información en un archivo de formato XLS. | @kai8024 | Yeimy |
 | RQ-05 | Los usuarios deben poder aplicar filtros adicionales, como tipo de habitación, número de personas, y servicios adicionales disponibles. | @kai8024 | Yeimy |
 | RQ-06 | Los usuarios deben poder realizar reservas seleccionando las habitaciones disponibles según su búsqueda. | @kai8024 | Yeimy |
-| RQ-07 | Los usuarios pueden seleccionar una reserva disponible, lo que los llevará a otra pantalla donde ingresarán datos adicionales como número de teléfono, dirección y fecha de la reserva, generando un número de reserva. | @kai8024 | Yeimy |
-| RQ-08 | En caso de no poder efectuarse la reserva, la habitación debe quedar como libre nuevamente. | @kai8024 | Yeimy |
+| RQ-07 | Los usuarios pueden seleccionar una reserva disponible, lo que los llevará a otra pantalla donde ingresarán datos adicionales como número de teléfono, dirección y fecha de la reserva, generando un número de reserva.  En caso de no poder efectuarse la reserva, la habitación debe quedar como libre nuevamente. | @kai8024 | Yeimy |
 | RQ-09 | La aplicación debe permitir a los usuarios gestionar sus reservas existentes, incluyendo la posibilidad de cancelar o modificar reservas. | @kai8024 | Yeimy |
 | RQ-10 | La aplicación debe proporcionar a los usuarios una lista de sitios y atracciones cercanas al hotel que pueden visitar durante su estancia. La información debe incluir descripciones de las atracciones, distancia desde el hotel, y opciones de transporte o actividades relacionadas. | @kai8024 | Yeimy |
 
