@@ -9,7 +9,7 @@
 * Los usuarios deben poder cerrar sesión de manera segura desde la pantalla principal de la aplicación.
 ### Búsqueda de Disponibilidad:
 
-* La aplicación debe permitir a los usuarios buscar disponibilidad de habitaciones en el hotel para un rango de fechas específico.
+* La aplicación debe permitir a los usuarios buscar disponibilidad de habitaciones en el hotel para un rango de fechas específico, visualizando los datos ordenados por precio y tipo de habitación, con los los campos uno, dos, tres y cuatro. Si son mas de 50 utilizar un paginador. Si se desea adicionar el botón descargar, y la lista de información se descarga en un archivo de formato xls.
 * Los usuarios deben poder aplicar filtros adicionales, como tipo de habitación, número de personas, y servicios adicionales disponibles.
 ### Gestión de Reservas:
 
