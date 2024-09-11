@@ -4,9 +4,9 @@
 
 ### Autenticación de Usuarios:
 
-* Los usuarios deben poder crear una cuenta mediante un proceso de registro que capture información básica como nombre, correo electrónico, y una contraseña segura.
+* Los usuarios deben poder crear una cuenta mediante un proceso de registro que capture información básica como nombre, correo electrónico, y una contraseña.
 * Los usuarios registrados deben poder iniciar sesión utilizando su correo electrónico y contraseña.
-* Los usuarios deben poder cerrar sesión de manera segura desde cualquier pantalla de la aplicación.
+* Los usuarios deben poder cerrar sesión de manera segura desde la pantalla principal de la aplicación.
 ### Búsqueda de Disponibilidad:
 
 * La aplicación debe permitir a los usuarios buscar disponibilidad de habitaciones en el hotel para un rango de fechas específico.
