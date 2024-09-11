@@ -19,7 +19,3 @@
 
 * La aplicación debe proporcionar a los usuarios una lista de sitios y atracciones cercanas al hotel que pueden visitar durante su estancia.
 * La información debe incluir descripciones de las atracciones, distancia desde el hotel, y opciones de transporte o actividades relacionadas.
-### Sistema de Sugerencias y Reclamos:
-
-* La aplicación debe contar con una funcionalidad para que los usuarios puedan enviar sugerencias o presentar reclamos directamente desde la plataforma.
-* Los usuarios deben poder describir su experiencia.
