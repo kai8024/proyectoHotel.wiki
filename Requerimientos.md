@@ -15,7 +15,7 @@
 
 * Los usuarios deben poder realizar reservas seleccionando las habitaciones disponibles según su búsqueda.
 * La aplicación debe permitir a los usuarios gestionar sus reservas existentes, incluyendo la posibilidad de cancelar o modificar reservas.
-### Información de Atracciones Cercanas:
+### Información de sitios de interés cercanos:
 
 * La aplicación debe proporcionar a los usuarios una lista de sitios y atracciones cercanas al hotel que pueden visitar durante su estancia.
 * La información debe incluir descripciones de las atracciones, distancia desde el hotel, y opciones de transporte o actividades relacionadas.
