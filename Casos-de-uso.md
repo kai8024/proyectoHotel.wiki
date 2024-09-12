@@ -11,6 +11,6 @@
 | [CU07](https://github.com/kai8024/proyectoHotel/wiki/CU07) | Ingresar datos adicionales en una reserva | Media |
 | [CU08](https://github.com/kai8024/proyectoHotel/wiki/CU08) | Gestionar reservas existentes | Media |
 | [CU09](https://github.com/kai8024/proyectoHotel/wiki/CU09) | Listar sitios y atracciones cercanas | Media |
-| [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Aplicar filtros adicionales en búsqueda de habitaciones | Media |
+
 
 
