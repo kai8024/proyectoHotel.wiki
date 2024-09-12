@@ -7,7 +7,7 @@
 | [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Cerrar Sesión | Media |
 | [CU04](https://github.com/kai8024/proyectoHotel/wiki/CU04) | Buscar disponibilidad de habitaciones | Alta |
 | [CU05](https://github.com/kai8024/proyectoHotel/wiki/CU05) | Aplicar filtros adicionales en búsqueda de habitaciones | Media |
-| [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Realizar reservas | Alta |
+| [CU06](https://github.com/kai8024/proyectoHotel/wiki/CU06) | Realizar reservas | Alta |
 | [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Ingresar datos adicionales en una reserva | Media |
 | [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Gestionar reservas existentes | Media |
 | [CU03](https://github.com/kai8024/proyectoHotel/wiki/CU03) | Listar sitios y atracciones cercanas | Media |
