@@ -14,4 +14,4 @@
 * Diagrama de clases (UML)
 ***
 ### Plan de pruebas
-* [Plan de pruebas](https://github.com/kai8024/proyectoHotel/wiki/Plan-de-prueba)
+* [Plan de pruebas](https://github.com/kai8024/proyectoHotel/wiki/Plan-de-pruebas)
