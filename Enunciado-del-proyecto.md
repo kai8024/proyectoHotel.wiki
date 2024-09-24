@@ -1,7 +1,6 @@
 
 # App de reserva y gestión de un Hotel
 ***
-
 ### Enunciado:
 
 El programa será un sistema de gestión de reservas para una cadena de hoteles que centraliza la administración de información relacionada con los hoteles, las habitaciones, los clientes, las reservas y los pagos. Permitirá a los usuarios gestionar fácilmente los datos de los hoteles, incluyendo su ubicación, sitios de interés cercanos y las habitaciones disponibles en cada establecimiento. Estas habitaciones contarán con características como el tipo, la tarifa y su estado actual (disponible, ocupada, en mantenimiento), lo que facilitará el control de la disponibilidad en tiempo real.
