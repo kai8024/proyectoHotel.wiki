@@ -9,5 +9,9 @@
 * [Casos de uso](https://github.com/kai8024/proyectoHotel/wiki/Casos-de-uso)
 
 ***
-### Diseño UML de la solución
-* Diseño UML de la solucion
+### Diseño
+* Diagrama casos de uso
+* Diagrama de clases (UML)
+***
+### Plan de pruebas
+* [Plan de pruebas](https://github.com/kai8024/proyectoHotel/wiki/Plan-de-prueba)
