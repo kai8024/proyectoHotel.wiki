@@ -11,7 +11,7 @@
 ***
 ### Diseño
 * Diagrama casos de uso
-* [Diagrama de clases (UML)](https://github.com/kai8024/proyectoHotel/wiki/Diagrama-de-Clases)
+* [Diagrama de clases ](https://github.com/kai8024/proyectoHotel/wiki/Diagrama-de-Clases)
 ***
 ### Plan de pruebas
 * [Plan de pruebas](https://github.com/kai8024/proyectoHotel/wiki/Plan-de-pruebas)
