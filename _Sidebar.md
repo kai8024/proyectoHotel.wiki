@@ -10,7 +10,7 @@
 
 ***
 ### Diseño
-* [Diagrama casos de uso ] (https://github.com/kai8024/proyectoHotel/wiki/diagrama-casos-de-uso)
+* [Diagrama casos de uso ](https://github.com/kai8024/proyectoHotel/wiki/diagrama-casos-de-uso)
 * [Diagrama de clases ](https://github.com/kai8024/proyectoHotel/wiki/Diagrama-de-Clases)
 ***
 ### Plan de pruebas
