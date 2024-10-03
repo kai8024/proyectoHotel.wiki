@@ -1,149 +1,137 @@
-# Plan de Pruebas para la Aplicación de Reserva y Gestión de un Hotel
+# Caso de Prueba para la Historia de Usuario
+## Aplicación de Software
 
-## 1. Objetivo del Plan de Pruebas
-El objetivo de este plan de pruebas es validar que la aplicación de reserva y gestión de habitaciones de hotel funcione correctamente de acuerdo con los requisitos funcionales y no funcionales. Las pruebas cubrirán todas las funcionalidades principales, como registro de usuarios, inicio/cierre de sesión, búsqueda de disponibilidad, gestión de reservas, pagos, y visualización de atracciones cercanas.
+**Tester:**  
+**Versión de lanzamiento:** 1.0  
+**Fecha:**  
 
-## 2. Alcance de las Pruebas
-El plan de pruebas abarca las siguientes funcionalidades de la aplicación:
-- Registro de usuario
-- Inicio y cierre de sesión
-- Búsqueda de disponibilidad de habitaciones
-- Aplicación de filtros en la búsqueda
-- Creación, modificación y cancelación de reservas
-- Gestión de pagos
-- Visualización de sitios turísticos cercanos
-- Seguridad y pruebas de estrés
+## Información de Prueba
+- **Caso de uso:**  
+- **Pre-requisitos:**  
+- **Código:**  
+- **Dependencias:**  
 
-## 3. Tipos de Pruebas
-- **Pruebas Funcionales**: Verificar que todas las características de la aplicación funcionen según lo esperado.
-- **Pruebas de UI**: Comprobar que la interfaz gráfica de usuario (GUI) sea amigable y funcional.
-- **Pruebas de Rendimiento**: Asegurar que el sistema maneje múltiples usuarios simultáneamente sin degradación del rendimiento.
-- **Pruebas de Seguridad**: Verificar que la aplicación proteja adecuadamente la información del usuario.
-- **Pruebas de Integración**: Asegurar que los módulos se integren correctamente y funcionen bien juntos.
-- **Pruebas de Regresión**: Comprobar que los cambios no rompan funcionalidades existentes.
+## Escenarios de Pruebas
 
----
-
-## 4. Casos de Prueba
-
-### 4.1 Registro de Usuario (RQ-01)
-- **ID**: TC-01
-- **Descripción**: Verificar que un usuario pueda registrarse correctamente con su nombre, correo electrónico y contraseña.
-- **Precondición**: La página de registro está accesible.
-- **Entradas**: Nombre, correo electrónico, contraseña.
-- **Pasos**:
-  1. Navegar a la pantalla de registro.
-  2. Ingresar datos válidos en los campos de nombre, correo electrónico y contraseña.
-  3. Hacer clic en el botón de "Registrarse".
-- **Resultado Esperado**: El usuario se registra con éxito, y su información se almacena en la base de datos.
-- **Resultado Alternativo**: Si los datos son inválidos o el correo ya está registrado, se muestra un mensaje de error apropiado.
-
-### 4.2 Inicio de Sesión (RQ-02)
-- **ID**: TC-02
-- **Descripción**: Verificar que un usuario registrado pueda iniciar sesión correctamente con su correo electrónico y contraseña.
-- **Precondición**: El usuario ya está registrado.
-- **Entradas**: Correo electrónico, contraseña.
-- **Pasos**:
-  1. Navegar a la pantalla de inicio de sesión.
-  2. Ingresar el correo electrónico y la contraseña correctos.
-  3. Hacer clic en "Iniciar sesión".
-- **Resultado Esperado**: El usuario accede al sistema con éxito.
-- **Resultado Alternativo**: Si las credenciales son incorrectas, se muestra un mensaje de error.
-
-### 4.3 Cierre de Sesión (RQ-03)
-- **ID**: TC-03
-- **Descripción**: Verificar que un usuario pueda cerrar sesión correctamente.
-- **Precondición**: El usuario está autenticado.
-- **Pasos**:
-  1. Hacer clic en el botón de "Cerrar sesión" en la pantalla principal.
-- **Resultado Esperado**: El usuario es redirigido a la pantalla de inicio de sesión.
-
-### 4.4 Búsqueda de Disponibilidad de Habitaciones (RQ-04)
-- **ID**: TC-04
-- **Descripción**: Verificar que los usuarios puedan buscar habitaciones disponibles para un rango de fechas.
-- **Precondición**: La base de datos tiene habitaciones disponibles para reservar.
-- **Entradas**: Fechas de entrada y salida.
-- **Pasos**:
-  1. Navegar a la pantalla de búsqueda de disponibilidad.
-  2. Ingresar las fechas de entrada y salida.
-  3. Hacer clic en "Buscar".
-- **Resultado Esperado**: La aplicación muestra las habitaciones disponibles, ordenadas por precio.
-- **Resultado Alternativo**: Si no hay habitaciones disponibles, se muestra un mensaje indicando que no hay resultados.
-
-### 4.5 Filtros en Búsqueda de Habitaciones (RQ-05)
-- **ID**: TC-05
-- **Descripción**: Verificar que los filtros funcionen correctamente en la búsqueda de habitaciones.
-- **Precondición**: La búsqueda básica de disponibilidad ya fue realizada.
-- **Entradas**: Filtros de personas y ubicación.
-- **Pasos**:
-  1. Aplicar los filtros de número de personas y ubicación del hotel.
-  2. Hacer clic en "Filtrar".
-- **Resultado Esperado**: Las habitaciones filtradas se muestran según los criterios seleccionados.
-
-### 4.6 Creación de Reservas (RQ-06)
-- **ID**: TC-06
-- **Descripción**: Verificar que los usuarios puedan crear reservas correctamente.
-- **Precondición**: El usuario está autenticado, hay habitaciones disponibles.
-- **Entradas**: Selección de habitación, fecha de reserva, datos adicionales del usuario.
-- **Pasos**:
-  1. Seleccionar una habitación disponible.
-  2. Ingresar la fecha de la reserva y datos adicionales.
-  3. Hacer clic en "Reservar".
-- **Resultado Esperado**: La reserva se crea con éxito, y el estado de la habitación cambia a "Ocupada".
-
-### 4.7 Modificación de Reservas (RQ-08)
-- **ID**: TC-07
-- **Descripción**: Verificar que los usuarios puedan modificar reservas existentes.
-- **Precondición**: El usuario tiene una reserva activa.
-- **Entradas**: Nuevos datos para la reserva.
-- **Pasos**:
-  1. Navegar a "Mis Reservas".
-  2. Seleccionar la reserva a modificar.
-  3. Ingresar los nuevos datos.
-  4. Hacer clic en "Guardar cambios".
-- **Resultado Esperado**: La reserva se actualiza correctamente.
-
-### 4.8 Cancelación de Reservas (RQ-08)
-- **ID**: TC-08
-- **Descripción**: Verificar que los usuarios puedan cancelar reservas activas.
-- **Precondición**: El usuario tiene una reserva activa.
-- **Entradas**: Ninguna.
-- **Pasos**:
-  1. Navegar a "Mis Reservas".
-  2. Seleccionar la reserva a cancelar.
-  3. Hacer clic en "Cancelar".
-- **Resultado Esperado**: La reserva es cancelada y el estado de la habitación cambia a "Disponible".
-
-### 4.9 Gestión de Pagos (RQ-09)
-- **ID**: TC-09
-- **Descripción**: Verificar que el sistema registre correctamente los pagos de una reserva.
-- **Precondición**: El usuario tiene una reserva activa.
-- **Entradas**: Monto del pago.
-- **Pasos**:
-  1. Realizar una reserva.
-  2. Pagar la tarifa correspondiente.
-  3. Verificar que el pago esté registrado.
-- **Resultado Esperado**: El sistema registra el pago como "Completado".
-
-### 4.10 Visualización de Atracciones Cercanas (RQ-09)
-- **ID**: TC-10
-- **Descripción**: Verificar que el sistema muestre las atracciones cercanas a un hotel seleccionado.
-- **Precondición**: El hotel tiene atracciones registradas.
-- **Pasos**:
-  1. Seleccionar un hotel.
-  2. Ver la lista de atracciones cercanas.
-- **Resultado Esperado**: Las atracciones cercanas al hotel se muestran correctamente.
+### Escenario No.1: Registrar Usuario
+- **Descripción:** Verificar que un nuevo usuario puede registrarse correctamente en el sistema.
+- **Precondiciones:** El usuario no debe estar registrado previamente en el sistema.
+- **Pasos de la prueba:**
+  1. Ir a la página de registro de usuarios.
+  2. Ingresar los datos requeridos (correo electrónico, contraseña).
+  3. Presionar el botón "Registrar".
+- **Resultado esperado:** El sistema crea la cuenta del usuario y lo redirige a la página de inicio de sesión o al dashboard principal con un mensaje de confirmación.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
 
 ---
 
-## 5. Criterios de Aceptación
-- Todas las pruebas funcionales deben pasar sin errores.
-- Las pruebas de seguridad deben validar que no hay vulnerabilidades críticas.
-- La interfaz debe ser intuitiva y funcional.
-- El rendimiento debe mantenerse dentro de parámetros aceptables incluso con múltiples usuarios.
+### Escenario No.2: Iniciar Sesión
+- **Descripción:** Verificar que un usuario registrado puede iniciar sesión exitosamente.
+- **Precondiciones:** El usuario debe estar registrado en el sistema.
+- **Pasos de la prueba:**
+  1. Ir a la página de inicio de sesión.
+  2. Ingresar el nombre de usuario y contraseña válidos.
+  3. Presionar el botón "Iniciar sesión".
+- **Resultado esperado:** El usuario es redirigido al dashboard principal.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
 
-## 6. Requisitos de Configuración
-- **Plataforma**: La aplicación debe estar desplegada en un servidor de pruebas.
-- **Base de datos**: Se requiere una base de datos para pruebas de registro, reservas, y pagos.
-- **Herramientas de pruebas**: Selenium (para pruebas de UI automatizadas), JUnit (para pruebas unitarias).
+---
 
+### Escenario No.3: Cerrar Sesión
+- **Descripción:** Verificar que un usuario puede cerrar sesión.
+- **Precondiciones:** El usuario debe estar autenticado en el sistema.
+- **Pasos de la prueba:**
+  1. Iniciar sesión con un usuario válido.
+  2. Ir al menú de usuario y seleccionar "Cerrar sesión".
+  3. Confirmar la acción.
+- **Resultado esperado:** El sistema cierra la sesión y redirige a la página de inicio.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.4: Buscar disponibilidad de habitaciones
+- **Descripción:** Verificar la funcionalidad de búsqueda de habitaciones disponibles.
+- **Precondiciones:** Deben existir habitaciones disponibles en la base de datos.
+- **Pasos de la prueba:**
+  1. Ir a la sección de búsqueda de habitaciones.
+  2. Ingresar fechas de entrada y salida.
+  3. Presionar "Buscar".
+- **Resultado esperado:** El sistema muestra las habitaciones disponibles para las fechas seleccionadas.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.5: Aplicar filtros adicionales en búsqueda de habitaciones
+- **Descripción:** Verificar que los filtros de búsqueda se aplican correctamente.
+- **Precondiciones:** Deben existir habitaciones con diferentes características.
+- **Pasos de la prueba:**
+  1. Iniciar una búsqueda de habitaciones.
+  2. Aplicar filtros (e.g., precio, tipo de cama).
+  3. Presionar "Aplicar filtros".
+- **Resultado esperado:** El sistema muestra solo las habitaciones que cumplen con los filtros seleccionados.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.6: Realizar reservas
+- **Descripción:** Verificar que el usuario puede realizar una reserva.
+- **Precondiciones:** El usuario debe estar autenticado y debe haber habitaciones disponibles.
+- **Pasos de la prueba:**
+  1. Iniciar sesión en el sistema.
+  2. Buscar disponibilidad de habitaciones.
+  3. Seleccionar una habitación y proceder a la reserva.
+  4. Completar los datos de la reserva.
+- **Resultado esperado:**  
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.7: Ingresar datos adicionales en una reserva
+- **Descripción:** Verificar que el usuario puede ingresar datos adicionales durante la reserva.
+- **Precondiciones:** El usuario debe estar autenticado y en proceso de realizar una reserva.
+- **Pasos de la prueba:**
+  1. Durante el proceso de reserva, ingresar datos adicionales (e.g., preferencias de cama, hora de llegada).
+  2. Completar la reserva.
+- **Resultado esperado:** Los datos adicionales se guardan correctamente junto con la reserva.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.8: Gestionar reservas existentes
+- **Descripción:** Verificar que el usuario puede visualizar y modificar sus reservas.
+- **Precondiciones:** El usuario debe haber realizado reservas previamente.
+- **Pasos de la prueba:**
+  1. Iniciar sesión en el sistema.
+  2. Ir a la sección de "Mis Reservas".
+  3. Seleccionar una reserva existente y modificarla.
+- **Resultado esperado:** El sistema muestra las reservas existentes y permite realizar modificaciones.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
+
+---
+
+### Escenario No.9: Listar sitios y atracciones cercanas
+- **Descripción:** Verificar que el sistema muestra correctamente sitios y atracciones cercanas a la ubicación del hotel.
+- **Precondiciones:** La ubicación del hotel debe estar registrada en el sistema.
+- **Pasos de la prueba:**
+  1. Ir a la página de detalles de una reserva.
+  2. Seleccionar "Sitios cercanos".
+- **Resultado esperado:** El sistema muestra una lista de sitios y atracciones cercanas al hotel.
+- **Resultado obtenido:**  
+- **Calificación:**  
+- **Observaciones:**  
