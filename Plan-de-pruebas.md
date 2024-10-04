@@ -1,1 +1,1 @@
-[Plan de pruebas de HabtaFinder](https://github.com/user-attachments/files/17251565/FORMATO.PLAN.DE.PRUEBAS.pdf)
+[PLAN DE PRUEBAS DE LA APLICACION "HABTAFINDER"](https://github.com/user-attachments/files/17251565/FORMATO.PLAN.DE.PRUEBAS.pdf)
